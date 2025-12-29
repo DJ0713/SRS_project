@@ -1,0 +1,44 @@
+{
+  "name": "6898bba0-f98a-4173-b2cb-85ce3392f09a-ab420629-f089-4bf2-b74f-30130193aef8",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^18.3.27",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.23",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "3.4",
+    "vite": "^7.2.4"
+  },
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamneo-production-4/6898bba0-f98a-4173-b2cb-85ce3392f09a-ab420629-f089-4bf2-b74f-30130193aef8.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/iamneo-production-4/6898bba0-f98a-4173-b2cb-85ce3392f09a-ab420629-f089-4bf2-b74f-30130193aef8/issues"
+  },
+  "homepage": "https://github.com/iamneo-production-4/6898bba0-f98a-4173-b2cb-85ce3392f09a-ab420629-f089-4bf2-b74f-30130193aef8#readme"
+}
